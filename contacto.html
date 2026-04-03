@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta a Importadora El Caserito. Cotiza por WhatsApp, formulario o email. Atención a mayoristas y distribuidores.">
+    <title>Contacto — Importadora El Caserito</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f9f9f7",
+                        "on-primary-container": "#8293b5",
+                        "surface-variant": "#e2e3e1",
+                        "surface-container-low": "#f4f4f2",
+                        "surface-container-highest": "#e2e3e1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#00210c",
+                        "secondary": "#745b00",
+                        "secondary-fixed": "#ffe08d",
+                        "tertiary-container": "#003316",
+                        "secondary-fixed-dim": "#ecc243",
+                        "outline": "#75777e",
+                        "surface-container": "#eeeeec",
+                        "on-surface": "#1a1c1b",
+                        "tertiary-fixed": "#7efba4",
+                        "primary-container": "#1a2b48",
+                        "on-secondary-container": "#735a00",
+                        "on-surface-variant": "#44474d",
+                        "outline-variant": "#c5c6ce",
+                        "background": "#f9f9f7",
+                        "surface-container-high": "#e8e8e6",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary-container": "#1ca85a",
+                        "on-primary": "#ffffff",
+                        "surface": "#f9f9f7",
+                        "secondary-container": "#fed353",
+                        "primary": "#031632",
+                        "tertiary": "#001c09",
+                        "on-background": "#1a1c1b",
+                        "error": "#ba1a1a"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-surface text-on-surface antialiased">
+
+<!-- ═══════════════════════════════════════
+     HEADER
+════════════════════════════════════════ -->
+<header class="fixed top-0 w-full z-50 bg-[#F9F9F7]/80 backdrop-blur-xl shadow-2xl shadow-[#1A1C1B]/5">
+    <nav class="flex justify-between items-center px-6 md:px-8 py-4 max-w-full">
+        <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary font-headline" aria-label="Inicio">
+            Importadora El Caserito
+        </a>
+        <div class="hidden md:flex items-center gap-8" role="navigation" aria-label="Navegación principal">
+            <a href="index.html"        data-page="home"         class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Home</a>
+            <a href="catalogo.html"     data-page="catalogo"     class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Catálogo</a>
+            <a href="como-comprar.html" data-page="como-comprar" class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Cómo Comprar</a>
+            <a href="contacto.html"     data-page="contacto"     class="text-primary font-bold border-b-2 border-secondary-fixed pb-1 font-label tracking-tight">Contacto</a>
+        </div>
+        <div class="hidden md:flex items-center gap-4">
+            <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+contactarme+con+un+ejecutivo+comercial"
+               target="_blank" rel="noopener noreferrer"
+               class="bg-tertiary-fixed text-on-tertiary-container px-6 py-2 rounded-lg font-bold flex items-center gap-2 hover:opacity-90 transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+                WhatsApp
+            </a>
+        </div>
+        <button id="mobile-menu-btn"
+                class="md:hidden flex items-center justify-center w-10 h-10 text-primary rounded-lg hover:bg-surface-container-low transition-colors"
+                aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+    </nav>
+    <div id="mobile-menu" class="flex-col gap-2 bg-surface/95 backdrop-blur-xl border-t border-outline-variant/20 px-6 py-6 md:hidden" role="navigation">
+        <a href="index.html"        data-page="home"         class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">home</span>Home</a>
+        <a href="catalogo.html"     data-page="catalogo"     class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">grid_view</span>Catálogo</a>
+        <a href="como-comprar.html" data-page="como-comprar" class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">help_outline</span>Cómo Comprar</a>
+        <a href="contacto.html"     data-page="contacto"     class="text-primary font-bold py-3 border-b border-outline-variant/10 flex items-center gap-3"><span class="material-symbols-outlined text-xl" aria-hidden="true">mail</span>Contacto</a>
+        <a href="https://wa.me/56983731288?text=Hola" target="_blank" rel="noopener noreferrer"
+           class="mt-4 bg-tertiary-fixed text-on-tertiary-container px-6 py-3 rounded-lg font-bold flex items-center gap-2 w-fit">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>WhatsApp
+        </a>
+    </div>
+</header>
+
+<main>
+
+<!-- ═══════════════════════════════════════
+     HERO SECCIÓN CONTACTO
+════════════════════════════════════════ -->
+<section class="pt-32 md:pt-40 pb-16 md:pb-20 px-6 md:px-20 bg-surface-container-low">
+    <div class="max-w-4xl mx-auto text-center">
+        <p class="text-on-tertiary-container font-bold text-sm uppercase tracking-widest mb-4">Atención Mayorista</p>
+        <h1 class="text-4xl md:text-6xl font-extrabold text-primary font-headline tracking-tighter leading-tight mb-6">
+            Hablemos de tu negocio
+        </h1>
+        <p class="text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto leading-relaxed">
+            Estamos para ayudarte a abastecer tu local con los mejores productos al mejor precio mayorista.
+        </p>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CANALES DE CONTACTO RÁPIDO
+════════════════════════════════════════ -->
+<section class="py-14 md:py-16 px-6 md:px-20 bg-surface">
+    <div class="max-w-5xl mx-auto">
+        <h2 class="text-2xl font-bold text-primary font-headline text-center mb-10">Contáctanos directamente</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 md:gap-6">
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+hacer+una+consulta+comercial"
+               target="_blank" rel="noopener noreferrer"
+               class="bg-surface-container-lowest rounded-xl p-7 text-center hover:shadow-xl transition-all group border border-transparent hover:border-secondary-fixed">
+                <div class="w-16 h-16 bg-[#7EFBA4]/30 rounded-full flex items-center justify-center mx-auto mb-5 group-hover:bg-[#7EFBA4]/60 transition-colors">
+                    <span class="material-symbols-outlined text-[#1CA85A] text-3xl" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat_bubble</span>
+                </div>
+                <h3 class="font-bold text-primary mb-1">WhatsApp</h3>
+                <p class="text-on-surface-variant text-sm mb-3">Respuesta inmediata</p>
+                <span class="text-primary font-bold text-sm">+56 9 1234 5678</span>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:ventas@elcaserito.cl?subject=Consulta%20Mayorista"
+               class="bg-surface-container-lowest rounded-xl p-7 text-center hover:shadow-xl transition-all group border border-transparent hover:border-secondary-fixed">
+                <div class="w-16 h-16 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-5 group-hover:bg-secondary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">mail</span>
+                </div>
+                <h3 class="font-bold text-primary mb-1">Correo</h3>
+                <p class="text-on-surface-variant text-sm mb-3">Respuesta &lt; 24 hrs hábiles</p>
+                <span class="text-primary font-bold text-sm">ventas@elcaserito.cl</span>
+            </a>
+
+            <!-- Teléfono -->
+            <a href="tel:+5622345678"
+               class="bg-surface-container-lowest rounded-xl p-7 text-center hover:shadow-xl transition-all group border border-transparent hover:border-secondary-fixed">
+                <div class="w-16 h-16 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-5 group-hover:bg-secondary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-primary text-3xl" aria-hidden="true">call</span>
+                </div>
+                <h3 class="font-bold text-primary mb-1">Teléfono</h3>
+                <p class="text-on-surface-variant text-sm mb-3">Lun–Vie 09:00–18:30</p>
+                <span class="text-primary font-bold text-sm">+56 2 2345 6789</span>
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FORMULARIO + INFO
+════════════════════════════════════════ -->
+<section class="py-16 md:py-20 px-6 md:px-20 bg-surface-container-low">
+    <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-16">
+
+            <!-- Información -->
+            <div>
+                <h2 class="text-2xl md:text-3xl font-black text-primary font-headline mb-6">Información de contacto</h2>
+
+                <div class="space-y-5 mb-10">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-secondary-fixed p-3 rounded-xl flex-shrink-0">
+                            <span class="material-symbols-outlined text-on-secondary-fixed" aria-hidden="true" style="font-variation-settings:'FILL' 1">location_on</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary mb-0.5">Dirección</h4>
+                            <p class="text-on-surface-variant text-sm">Calle Los Importadores 456, Santiago, Chile</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-secondary-fixed p-3 rounded-xl flex-shrink-0">
+                            <span class="material-symbols-outlined text-on-secondary-fixed" aria-hidden="true" style="font-variation-settings:'FILL' 1">schedule</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary mb-0.5">Horarios de Atención</h4>
+                            <p class="text-on-surface-variant text-sm">Lunes a Viernes: 09:00 – 18:30</p>
+                            <p class="text-on-surface-variant text-sm">Sábado: 09:00 – 14:00</p>
+                            <p class="text-on-surface-variant text-sm">Domingo: Cerrado</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-secondary-fixed p-3 rounded-xl flex-shrink-0">
+                            <span class="material-symbols-outlined text-on-secondary-fixed" aria-hidden="true" style="font-variation-settings:'FILL' 1">storefront</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-primary mb-0.5">Visitas a Bodega</h4>
+                            <p class="text-on-surface-variant text-sm">Coordina tu visita previa comunicación con un ejecutivo comercial.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa simplificado -->
+                <div class="rounded-xl overflow-hidden bg-surface-container-high h-48 flex items-center justify-center">
+                    <div class="text-center text-on-surface-variant">
+                        <span class="material-symbols-outlined text-4xl mb-2 block" aria-hidden="true">map</span>
+                        <p class="text-sm font-medium">Santiago, Chile</p>
+                        <a href="https://www.google.com/maps/search/Santiago+Chile" target="_blank" rel="noopener noreferrer"
+                           class="text-primary font-bold text-xs hover:underline underline-offset-4 mt-1 block">
+                            Ver en Google Maps →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulario -->
+            <div>
+                <h2 class="text-2xl md:text-3xl font-black text-primary font-headline mb-6">Envíanos un mensaje</h2>
+
+                <form class="space-y-4" onsubmit="return false">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="contact-nombre" class="block text-sm font-medium text-on-surface mb-1.5">Nombre completo <span class="text-error" aria-hidden="true">*</span></label>
+                            <input id="contact-nombre" type="text" placeholder="Tu nombre" class="form-input" required autocomplete="name">
+                        </div>
+                        <div>
+                            <label for="contact-empresa" class="block text-sm font-medium text-on-surface mb-1.5">Nombre de tu negocio</label>
+                            <input id="contact-empresa" type="text" placeholder="Bazar, librería, etc." class="form-input">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="contact-email" class="block text-sm font-medium text-on-surface mb-1.5">Correo electrónico <span class="text-error" aria-hidden="true">*</span></label>
+                        <input id="contact-email" type="email" placeholder="tu@email.com" class="form-input" required autocomplete="email">
+                    </div>
+
+                    <div>
+                        <label for="contact-tel" class="block text-sm font-medium text-on-surface mb-1.5">Teléfono / WhatsApp</label>
+                        <input id="contact-tel" type="tel" placeholder="+56 9 XXXX XXXX" class="form-input" autocomplete="tel">
+                    </div>
+
+                    <div>
+                        <label for="contact-rubro" class="block text-sm font-medium text-on-surface mb-1.5">Tipo de negocio</label>
+                        <select id="contact-rubro" class="form-input">
+                            <option value="">Selecciona tu rubro...</option>
+                            <option>Librería</option>
+                            <option>Bazar</option>
+                            <option>Juguetería</option>
+                            <option>Minimarket</option>
+                            <option>Emprendedor / Revendedor</option>
+                            <option>Tienda de barrio</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="contact-mensaje" class="block text-sm font-medium text-on-surface mb-1.5">Mensaje <span class="text-error" aria-hidden="true">*</span></label>
+                        <textarea id="contact-mensaje"
+                                  rows="5"
+                                  placeholder="Cuéntanos qué productos te interesan, volúmenes estimados, o cualquier consulta comercial..."
+                                  class="form-input resize-none"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit"
+                            class="w-full editorial-gradient text-white py-4 rounded-lg font-bold text-base transition-all hover:shadow-lg hover:opacity-95 active:scale-[0.99]">
+                        Enviar Mensaje
+                    </button>
+
+                    <p class="text-xs text-center text-on-surface-variant">
+                        O escríbenos directamente por
+                        <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos+mayoristas"
+                           target="_blank" rel="noopener noreferrer"
+                           class="text-on-tertiary-container font-bold hover:underline underline-offset-2">
+                            WhatsApp
+                        </a>
+                        para respuesta inmediata.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CTA FINAL
+════════════════════════════════════════ -->
+<section class="py-16 md:py-20 px-6 md:px-20 bg-surface">
+    <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-black text-primary font-headline tracking-tight mb-4">¿Prefieres explorar primero?</h2>
+        <p class="text-on-surface-variant text-lg mb-8">Revisa nuestro catálogo completo y cuando tengas tu lista, cotiza directamente por WhatsApp.</p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="catalogo.html" class="editorial-gradient text-white px-8 py-4 rounded-lg font-bold text-lg hover:shadow-xl transition-all active:scale-95">
+                Ver Catálogo
+            </a>
+            <a href="como-comprar.html" class="bg-surface-container-low text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-surface-container-high transition-all active:scale-95 border border-outline-variant/20">
+                Cómo Comprar
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer class="bg-[#F4F4F2]" aria-label="Pie de página">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12 px-6 md:px-12 py-14 md:py-16 max-w-7xl mx-auto">
+        <div class="sm:col-span-2 md:col-span-1">
+            <span class="text-xl font-black text-primary mb-4 block font-headline">Importadora El Caserito</span>
+            <p class="text-slate-500 text-sm mb-6 leading-relaxed">Tu socio estratégico en importaciones y ventas al por mayor.</p>
+            <div class="flex gap-4">
+                <a href="#" class="text-slate-400 hover:text-primary transition-colors text-sm hover:underline decoration-secondary-fixed underline-offset-4">Facebook</a>
+                <a href="#" class="text-slate-400 hover:text-primary transition-colors text-sm hover:underline decoration-secondary-fixed underline-offset-4">Instagram</a>
+            </div>
+        </div>
+        <div>
+            <h4 class="font-bold text-primary mb-5">Contacto</h4>
+            <ul class="space-y-3 text-slate-500 text-sm">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">phone</span><a href="tel:+56983731288" class="hover:text-primary transition-colors">+56 9 1234 5678</a></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">email</span><a href="mailto:ventas@elcaserito.cl" class="hover:text-primary transition-colors">ventas@elcaserito.cl</a></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">location_on</span>Santiago, Chile</li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-bold text-primary mb-5">Horarios</h4>
+            <ul class="space-y-2 text-slate-500 text-sm">
+                <li>Lunes a Viernes: 09:00 – 18:30</li>
+                <li>Sábado: 09:00 – 14:00</li>
+                <li>Domingo: Cerrado</li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-bold text-primary mb-5">Explorar</h4>
+            <ul class="space-y-2 text-sm">
+                <li><a href="index.html"        class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Home</a></li>
+                <li><a href="catalogo.html"     class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Catálogo</a></li>
+                <li><a href="como-comprar.html" class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Cómo Comprar</a></li>
+                <li><a href="como-comprar.html#faq" class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Preguntas Frecuentes</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="border-t border-slate-200 py-6 px-6 md:px-12 text-center text-xs text-slate-400">
+        © 2025 Importadora El Caserito. Todos los derechos reservados.
+    </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos+del+cat%C3%A1logo+para+mi+negocio"
+   target="_blank" rel="noopener noreferrer"
+   class="whatsapp-float bg-[#7EFBA4]/90 backdrop-blur-md text-[#1CA85A] px-5 py-3.5 rounded-full shadow-2xl flex items-center gap-2 font-bold hover:scale-105 transition-transform"
+   aria-label="Consultar por WhatsApp">
+    <span class="material-symbols-outlined text-2xl" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat_bubble</span>
+    <span class="hidden sm:inline wa-label text-sm">¿Necesitas ayuda?</span>
+</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

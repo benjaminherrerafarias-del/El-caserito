@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Importadora El Caserito — Distribuidora mayorista de juguetes, papelería, electrónica, bazar y más. Cotiza por WhatsApp.">
+    <title>Importadora El Caserito — Catálogo Mayorista</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f9f9f7",
+                        "on-primary-container": "#8293b5",
+                        "surface-variant": "#e2e3e1",
+                        "surface-container-low": "#f4f4f2",
+                        "surface-container-highest": "#e2e3e1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#00210c",
+                        "secondary": "#745b00",
+                        "secondary-fixed": "#ffe08d",
+                        "tertiary-container": "#003316",
+                        "secondary-fixed-dim": "#ecc243",
+                        "outline": "#75777e",
+                        "surface-container": "#eeeeec",
+                        "on-surface": "#1a1c1b",
+                        "tertiary-fixed": "#7efba4",
+                        "primary-container": "#1a2b48",
+                        "on-secondary-container": "#735a00",
+                        "on-surface-variant": "#44474d",
+                        "outline-variant": "#c5c6ce",
+                        "background": "#f9f9f7",
+                        "surface-container-high": "#e8e8e6",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary-container": "#1ca85a",
+                        "on-primary": "#ffffff",
+                        "surface": "#f9f9f7",
+                        "secondary-container": "#fed353",
+                        "primary": "#031632",
+                        "tertiary": "#001c09",
+                        "on-background": "#1a1c1b",
+                        "error": "#ba1a1a"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-surface text-on-surface antialiased">
+
+<!-- ═══════════════════════════════════════
+     HEADER
+════════════════════════════════════════ -->
+<header class="fixed top-0 w-full z-50 bg-[#F9F9F7]/80 backdrop-blur-xl shadow-2xl shadow-[#1A1C1B]/5">
+    <nav class="flex justify-between items-center px-6 md:px-8 py-4 max-w-full">
+
+        <!-- Logo -->
+        <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary font-headline" aria-label="Inicio">
+            Importadora El Caserito
+        </a>
+
+        <!-- Nav desktop -->
+        <div class="hidden md:flex items-center gap-8" role="navigation" aria-label="Navegación principal">
+            <a href="index.html"         data-page="home"         class="text-primary font-bold border-b-2 border-secondary-fixed pb-1 font-label tracking-tight">Home</a>
+            <a href="catalogo.html"      data-page="catalogo"     class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Catálogo</a>
+            <a href="como-comprar.html"  data-page="como-comprar" class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Cómo Comprar</a>
+            <a href="contacto.html"      data-page="contacto"     class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Contacto</a>
+        </div>
+
+        <!-- Acciones desktop -->
+        <div class="hidden md:flex items-center gap-4">
+            <div class="relative">
+                <label for="search-header" class="sr-only">Buscar productos</label>
+                <input id="search-header"
+                       type="search"
+                       placeholder="Buscar productos..."
+                       class="bg-surface-container-low border-none rounded-lg px-4 py-2 text-sm w-64 focus:ring-2 ring-primary/50 transition-all"
+                       onkeydown="if(event.key==='Enter'){window.location='catalogo.html?q='+encodeURIComponent(this.value)}">
+                <span class="material-symbols-outlined absolute right-3 top-2 text-on-surface-variant text-xl" aria-hidden="true">search</span>
+            </div>
+            <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos+del+cat%C3%A1logo+para+mi+negocio"
+               target="_blank" rel="noopener noreferrer"
+               class="bg-tertiary-fixed text-on-tertiary-container px-6 py-2 rounded-lg font-bold flex items-center gap-2 hover:opacity-90 transition-all active:scale-95">
+                <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+                WhatsApp
+            </a>
+        </div>
+
+        <!-- Hamburger mobile -->
+        <button id="mobile-menu-btn"
+                class="md:hidden flex items-center justify-center w-10 h-10 text-primary rounded-lg hover:bg-surface-container-low transition-colors"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="mobile-menu">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+    </nav>
+
+    <!-- Nav mobile -->
+    <div id="mobile-menu"
+         class="flex-col gap-2 bg-surface/95 backdrop-blur-xl border-t border-outline-variant/20 px-6 py-6 md:hidden"
+         role="navigation"
+         aria-label="Menú mobile">
+        <a href="index.html"        data-page="home"         class="text-primary font-bold py-3 border-b border-outline-variant/10 flex items-center gap-3">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">home</span>Home
+        </a>
+        <a href="catalogo.html"     data-page="catalogo"     class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">grid_view</span>Catálogo
+        </a>
+        <a href="como-comprar.html" data-page="como-comprar" class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">help_outline</span>Cómo Comprar
+        </a>
+        <a href="contacto.html"     data-page="contacto"     class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-xl" aria-hidden="true">mail</span>Contacto
+        </a>
+        <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos"
+           target="_blank" rel="noopener noreferrer"
+           class="mt-4 bg-tertiary-fixed text-on-tertiary-container px-6 py-3 rounded-lg font-bold flex items-center gap-2 w-fit">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            WhatsApp
+        </a>
+    </div>
+</header>
+
+<main>
+
+<!-- ═══════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="relative min-h-[680px] md:min-h-[780px] flex items-center px-6 md:px-20 overflow-hidden pt-20">
+    <!-- Fondo con overlay -->
+    <div class="absolute inset-0 z-0">
+        <div class="absolute inset-0 bg-primary/50 z-10"></div>
+        <img class="w-full h-full object-cover"
+             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmh6WKiY3jz5zQQTU20fjuxFcJvZ2QOKA10cb2zsv7uvjtC8hXzpuHnY5fHUeYo-7Yy9WVnX1TYBMGhvKSlpUl0QPNYLKO1CUR9FfGGMnVSCHGaLzijhliSHO9AOm4SVcRyt3DUZp85bUPdsfTMjeTrj_CW3LTsCleUQNtohHQaapN87Bc2f4qZLvUK9Tk3z0-hVNHp0gRSX1gHJxTXW6s578vHaDFJ_zYG_um8X09d0Omw0JlSsacTH7MfE4Odp5uOtoVcLUJ_2c"
+             alt="Bodega mayorista organizada con pasillos de productos importados">
+    </div>
+
+    <!-- Contenido -->
+    <div class="relative z-20 max-w-4xl">
+        <p class="text-secondary-fixed font-bold text-sm uppercase tracking-widest mb-4">Distribución Mayorista · Santiago, Chile</p>
+        <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white font-headline leading-tight tracking-tighter mb-6">
+            Tu Aliado Mayorista: <span class="text-secondary-fixed">Variedad, Orden y Confianza</span> para tu Negocio
+        </h1>
+        <p class="text-lg md:text-xl text-white/80 mb-10 max-w-2xl font-medium">
+            Abastecemos tu local con los mejores productos importados. Calidad garantizada y atención personalizada para potenciar tus ventas.
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <a href="catalogo.html"
+               class="editorial-gradient text-white px-8 py-4 rounded-lg font-bold text-lg hover:shadow-xl transition-all active:scale-95">
+                Ver Catálogo
+            </a>
+            <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos+del+cat%C3%A1logo+para+mi+negocio"
+               target="_blank" rel="noopener noreferrer"
+               class="bg-secondary-fixed text-on-secondary-fixed px-8 py-4 rounded-lg font-bold text-lg hover:bg-secondary-fixed-dim transition-all active:scale-95">
+                Cotizar por WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     EXPLORA POR CATEGORÍA
+════════════════════════════════════════ -->
+<section class="py-20 md:py-24 px-6 md:px-20 bg-surface">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-12 gap-4">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headline tracking-tight mb-2">Explora por Categoría</h2>
+                <p class="text-on-surface-variant text-lg">Encuentra exactamente lo que tu inventario necesita</p>
+            </div>
+            <a href="catalogo.html" class="text-primary font-bold flex items-center gap-2 hover:underline underline-offset-4 whitespace-nowrap">
+                Ver todas <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+        </div>
+
+        <!-- Bento grid de categorías -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            <!-- Grande: Juguetes -->
+            <a href="catalogo.html?cat=juguetes"
+               class="col-span-2 row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-lowest aspect-square md:aspect-auto"
+               style="min-height: 300px;">
+                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJH8r9EaJ0NZwpu3Oc3mNv_3h9E69uPmB92F-9XUksbfr4NUCg5Wh5jFPYUW6Lt1rCW2SpIR1u_LIrnnLBgAdLnme6Q97N2cxRQZ7qtm_8goRdK_5VjSMv5fEfJ6O2p-uWD8LOWpuDJylzE03ma-fvufIZkDrCUboJmO6z6BzQ9wmhny5GHhTLrisJhuns4WymHXe2AId6TXIOV5yCDaH3Mh6MsFCleIVmRKfjJn24JiR3EYiBifTVoIdnPUfvcZQX6cvkdtE4lOE"
+                     alt="Juguetes — colección de juguetes de madera y plástico sobre fondo pastel">
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-6 md:p-8">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-white mb-1">Juguetes</h3>
+                        <p class="text-white/80 text-sm">Tendencias y clásicos para todas las edades</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Papelería -->
+            <a href="catalogo.html?cat=papeleria"
+               class="group relative overflow-hidden rounded-xl bg-surface-container-lowest aspect-square">
+                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNUMuCUVUPt5-10Q3Gbt0M65l_ERuIIxkYhgPd2_EiuXlE__lG6UvQ-ZFSub7Jj9qy25a8CnMihZlucxEXwtUPjgJKEnVvOjzMMfru-cdZiekmUGrrGtt6Qaw_uT-ycr91cfV8pn8ENL27Z98IrkNaAU0miER3TvJ_vtdkwE6K2mRSpPo2xxzc6fpds_EYnRLAxmZDgkMt1AHxHrcWcUldZxKuX6AGYfJsyxGGWS8ij4YQikMZEtjdsZ_jYRzMmmSPPKorLwjbbIo"
+                     alt="Papelería — útiles de escritorio y librería">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-end p-4">
+                    <h3 class="text-lg font-bold text-white">Papelería</h3>
+                </div>
+            </a>
+
+            <!-- Electrónica -->
+            <a href="catalogo.html?cat=electronica"
+               class="group relative overflow-hidden rounded-xl bg-surface-container-lowest aspect-square">
+                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL9hhd6eEh4fL1i3LXDPX2R8xFVOWP3BmrrUrTS2oqJIMtmteLqA0H1BlcQFpOlDinA6QeZ3wkt903VAo3YAY5LyW1cXOrG2Twn82cz2tShh61wWd2AKzYbB5XjGK-4dOm_2bZVApTReN01_w58s4eX-Oimc87AlLy41-nY6E4Tyg_2oR1xqI8J0iK2ikrxzjbbOOew078Q_8wX-diIRn_gpaHVFMtZdgwkt0mvHHTeheSMnfI_wet6JL1qqsQVeFdbGVwtS-VBqs"
+                     alt="Electrónica — audífonos, cargadores y accesorios tecnológicos">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-end p-4">
+                    <h3 class="text-lg font-bold text-white">Electrónica</h3>
+                </div>
+            </a>
+
+            <!-- Hogar -->
+            <a href="catalogo.html?cat=hogar"
+               class="group relative overflow-hidden rounded-xl bg-surface-container-lowest aspect-square">
+                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3cj4eaTlHY8sjRdFH0ZLqDHUcWsTQlmZF9vwBUMxsKm8H_I__4e0XHL46Rr8QqwXOCSx2x7occ-9CKnVcQsX8EC8-BbADSgxv-kqjKbj7GwjUg7ILjeWYdyzAfdRWjUKjhcjGU8V3J4DwirsxxzM1k-lEaheWv-MkT0W22bgchCr8iD0ooNguf3_Ku9t92GQEmDfmq8PlA-gRvCz_pqp79mwsH8X1vArG5poN4VpFZsBlo_S_fG9aROqZs4tEMv7pz-pXMuLLaco"
+                     alt="Hogar — artículos de bazar y decoración">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-end p-4">
+                    <h3 class="text-lg font-bold text-white">Hogar</h3>
+                </div>
+            </a>
+
+            <!-- Mascotas -->
+            <a href="catalogo.html?cat=mascotas"
+               class="group relative overflow-hidden rounded-xl bg-surface-container-lowest aspect-square">
+                <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxB3M3U6XO4qD8zf_xfMinh_vqyZ2ag3QADHP17ZhtGlk801lKTNf2B80UH_adC_WcbDKd2uL-lzDGB6TEuxwOVEA9KeF8w0wbNhp5eXYmBg59vzJq1GXomBKNL21ZzjkDGdzoNtrrSQQZMaTDRs0ViAxaaR6Z-Cfdn4NhEQdG0YLxG4pOQ2tW3qI6j95wpT7iLFtiCmoadujaSy03qTZ_h3PRn-UPmWVccVo3ALKljLgA4YACnl7jhcezMcdE61Eiocgw1TcSlKs"
+                     alt="Mascotas — accesorios y productos para mascotas">
+                <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex items-end p-4">
+                    <h3 class="text-lg font-bold text-white">Mascotas</h3>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     COMPRAR SEGÚN MI RUBRO
+════════════════════════════════════════ -->
+<section class="py-20 md:py-24 px-6 md:px-20 bg-surface-container-low">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headline mb-4">Comprar según mi rubro</h2>
+            <p class="text-on-surface-variant text-lg">Soluciones a medida para cada tipo de negocio</p>
+        </div>
+        <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+            <a href="catalogo.html?rubro=librerias"
+               class="bg-surface-container-lowest p-6 md:p-8 rounded-xl w-44 md:w-56 text-center hover:shadow-xl transition-all group cursor-pointer border border-transparent hover:border-secondary-fixed">
+                <div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">menu_book</span>
+                </div>
+                <h3 class="font-bold text-primary">Librerías</h3>
+            </a>
+            <a href="catalogo.html?rubro=jugeterias"
+               class="bg-surface-container-lowest p-6 md:p-8 rounded-xl w-44 md:w-56 text-center hover:shadow-xl transition-all group cursor-pointer border border-transparent hover:border-secondary-fixed">
+                <div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">smart_toy</span>
+                </div>
+                <h3 class="font-bold text-primary">Jugueterías</h3>
+            </a>
+            <a href="catalogo.html?rubro=bazares"
+               class="bg-surface-container-lowest p-6 md:p-8 rounded-xl w-44 md:w-56 text-center hover:shadow-xl transition-all group cursor-pointer border border-transparent hover:border-secondary-fixed">
+                <div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">shopping_basket</span>
+                </div>
+                <h3 class="font-bold text-primary">Bazares</h3>
+            </a>
+            <a href="catalogo.html?rubro=minimarkets"
+               class="bg-surface-container-lowest p-6 md:p-8 rounded-xl w-44 md:w-56 text-center hover:shadow-xl transition-all group cursor-pointer border border-transparent hover:border-secondary-fixed">
+                <div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">store</span>
+                </div>
+                <h3 class="font-bold text-primary">Minimarkets</h3>
+            </a>
+            <a href="catalogo.html?rubro=emprendedores"
+               class="bg-surface-container-lowest p-6 md:p-8 rounded-xl w-44 md:w-56 text-center hover:shadow-xl transition-all group cursor-pointer border border-transparent hover:border-secondary-fixed">
+                <div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-secondary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">rocket_launch</span>
+                </div>
+                <h3 class="font-bold text-primary">Emprendedores</h3>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     PRODUCTOS DESTACADOS
+════════════════════════════════════════ -->
+<section class="py-20 md:py-24 px-6 md:px-20 bg-surface">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-12 gap-4">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headline">Productos Destacados</h2>
+            <a href="catalogo.html" class="text-primary font-bold flex items-center gap-2 hover:underline underline-offset-4 whitespace-nowrap">
+                Ver catálogo <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+
+            <!-- Card 1 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group">
+                <div class="aspect-square bg-surface-container-low relative overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqli-bIueYQO51ozQvlTBZyAEP8lk4i2n2lqWW-2RemOWtxSzu7YS-XzTQkhF3GYHfrvuD2dfWH2hCoLyAsktZ39xbim6oAjx6Hht-rbUQVaJp8nZZPsUlZItkxBMP-WcmK3WDsRRlZI5NFU7z4htEkzKSqs1MOEDliP-JwIXe-QGdG-y7Pwv_0dLHeW1Y8vzh3Bdux184KhLXXLpsS3OilaARa10iWG7TgL8MaQxP5M8BEWodBhi_CQ"
+                         alt="Balanza de Cocina Digital Pro">
+                    <div class="absolute top-4 left-4 bg-secondary-fixed text-on-secondary-fixed text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Nuevo</div>
+                </div>
+                <div class="p-5 md:p-6">
+                    <p class="text-on-surface-variant text-xs mb-1 font-medium">Bazar · SKU: EC-9821</p>
+                    <h3 class="font-bold text-primary text-lg mb-3 line-clamp-1">Balanza de Cocina Digital Pro</h3>
+                    <p class="text-primary font-black text-xl mb-4">Desde $12.500</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="producto.html" class="text-center py-2.5 bg-surface-container-low text-primary font-bold rounded-lg text-sm hover:bg-surface-container-high transition-colors">
+                            Ver Detalle
+                        </a>
+                        <button onclick="consultarProducto('Balanza de Cocina Digital Pro','EC-9821')"
+                                class="py-2.5 bg-tertiary-fixed text-on-tertiary-container font-bold rounded-lg flex items-center justify-center gap-2 text-sm hover:opacity-90 transition-opacity">
+                            <span class="material-symbols-outlined text-lg" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                            Consultar WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group">
+                <div class="aspect-square bg-surface-container-low relative overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgY_TfptA-SzihE1bRAW3qbICE7JOcxGsGz05P4Rd872oneIwnZQd2Gvfzz0_Okro14geC7N071AP697-HPnZ3d-A7Tl60s6fixm6hRGft54tTMpyW4UIS5ukkFV_X8kDBMqvbI3ZwA5csqGWHCM2fp96SdxjWxk1aB3x-iZitzfdgeF2Mczx_iiD1c7OeDUVNGbPxyJ1nGVcDxl1MRhQIKqkn5OYhY65DoD7z6iJ-5z3L0wVVNR6yd5sd8Q40_7yyNhCE4EAdSho"
+                         alt="Set Marcadores x48 Colores">
+                </div>
+                <div class="p-5 md:p-6">
+                    <p class="text-on-surface-variant text-xs mb-1 font-medium">Papelería · SKU: EC-4532</p>
+                    <h3 class="font-bold text-primary text-lg mb-3 line-clamp-1">Set Marcadores x48 Colores</h3>
+                    <p class="text-primary font-black text-xl mb-4">Desde $8.900</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="producto.html" class="text-center py-2.5 bg-surface-container-low text-primary font-bold rounded-lg text-sm hover:bg-surface-container-high transition-colors">
+                            Ver Detalle
+                        </a>
+                        <button onclick="consultarProducto('Set Marcadores x48 Colores','EC-4532')"
+                                class="py-2.5 bg-tertiary-fixed text-on-tertiary-container font-bold rounded-lg flex items-center justify-center gap-2 text-sm hover:opacity-90 transition-opacity">
+                            <span class="material-symbols-outlined text-lg" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                            Consultar WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group">
+                <div class="aspect-square bg-surface-container-low relative overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8aE07iW-hcLzn3F4uXu2JOTd9Q3PCReoaGI46pbHy_ix7ICntRqAo1EtJfeNGYSHep-V3UrAC5QnOynJJceWRO1nGTcQTOtRyIC4wBZisl1_9Tak_jJBq_yPXXKMoBiEWTv_3Z_mddpdrRCu7P112JYrrv8a7rQ8yWr70s4Y4GbUAZycGlvl7-JzFtXKKIuvY08Yz-lgBxDTZbDhsh2PrEgRA-tQPStwZADkIS4ZcNxI-6bBjswcrqb56jl88oQckO7v8y264zMw"
+                         alt="Collar de Cuero Premium — Mascotas">
+                </div>
+                <div class="p-5 md:p-6">
+                    <p class="text-on-surface-variant text-xs mb-1 font-medium">Mascotas · SKU: EC-1120</p>
+                    <h3 class="font-bold text-primary text-lg mb-3 line-clamp-1">Collar de Cuero Premium</h3>
+                    <p class="text-primary font-black text-xl mb-4">Desde $4.200</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="producto.html" class="text-center py-2.5 bg-surface-container-low text-primary font-bold rounded-lg text-sm hover:bg-surface-container-high transition-colors">
+                            Ver Detalle
+                        </a>
+                        <button onclick="consultarProducto('Collar de Cuero Premium','EC-1120')"
+                                class="py-2.5 bg-tertiary-fixed text-on-tertiary-container font-bold rounded-lg flex items-center justify-center gap-2 text-sm hover:opacity-90 transition-opacity">
+                            <span class="material-symbols-outlined text-lg" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                            Consultar WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group">
+                <div class="aspect-square bg-surface-container-low relative overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuAewshshr85qZv9lld4LGhkd917VkXM2DArUA2rCkiD4vERea1dj9wHnPD7pqhYaN8kiRcLmxQykPz-P3cyZbJRqQVclX2C1SwV3X5KJhzzLpm3eBkT1Oxkt256sJc73oQeZ-NwwqKCg9kFcniFyRTxjwW26EYzydg-rUgsIKqhz-oWra8Ch-zXelPneOVv-EVD_ogo5aONmZoV-uGrc1CTMUin_w9eTZpJol9deZvhBEF0UHSRL8CcPy8TaFvNK6SnJf6q2Ofr61U"
+                         alt="Audífonos Bluetooth Pro X">
+                </div>
+                <div class="p-5 md:p-6">
+                    <p class="text-on-surface-variant text-xs mb-1 font-medium">Electrónica · SKU: EC-7761</p>
+                    <h3 class="font-bold text-primary text-lg mb-3 line-clamp-1">Audífonos Bluetooth Pro X</h3>
+                    <p class="text-primary font-black text-xl mb-4">Desde $22.000</p>
+                    <div class="flex flex-col gap-2">
+                        <a href="producto.html" class="text-center py-2.5 bg-surface-container-low text-primary font-bold rounded-lg text-sm hover:bg-surface-container-high transition-colors">
+                            Ver Detalle
+                        </a>
+                        <button onclick="consultarProducto('Audífonos Bluetooth Pro X','EC-7761')"
+                                class="py-2.5 bg-tertiary-fixed text-on-tertiary-container font-bold rounded-lg flex items-center justify-center gap-2 text-sm hover:opacity-90 transition-opacity">
+                            <span class="material-symbols-outlined text-lg" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                            Consultar WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CÓMO COMPRAR (resumen)
+════════════════════════════════════════ -->
+<section class="py-20 md:py-24 px-6 md:px-20 bg-surface-container-low">
+    <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16 md:mb-20">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-primary font-headline mb-4">¿Cómo Comprar?</h2>
+            <p class="text-on-surface-variant text-lg">Un proceso simple diseñado para mayoristas</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 relative">
+            <!-- Línea conectora (solo desktop) -->
+            <div class="hidden md:block absolute top-10 left-0 w-full h-0.5 bg-secondary-fixed/30 z-0" aria-hidden="true"></div>
+
+            <div class="text-center relative z-10">
+                <div class="w-20 h-20 bg-surface-container-lowest rounded-2xl flex items-center justify-center mx-auto mb-6 text-primary border-2 border-secondary-fixed">
+                    <span class="material-symbols-outlined text-4xl" aria-hidden="true">search_insights</span>
+                </div>
+                <h3 class="font-bold text-xl mb-2">1. Explora</h3>
+                <p class="text-on-surface-variant text-sm">Navega por nuestro catálogo digital actualizado.</p>
+            </div>
+            <div class="text-center relative z-10">
+                <div class="w-20 h-20 bg-surface-container-lowest rounded-2xl flex items-center justify-center mx-auto mb-6 text-primary border-2 border-secondary-fixed">
+                    <span class="material-symbols-outlined text-4xl" aria-hidden="true">checklist</span>
+                </div>
+                <h3 class="font-bold text-xl mb-2">2. Selecciona</h3>
+                <p class="text-on-surface-variant text-sm">Elige los productos y cantidades que necesites.</p>
+            </div>
+            <div class="text-center relative z-10">
+                <div class="w-20 h-20 bg-surface-container-lowest rounded-2xl flex items-center justify-center mx-auto mb-6 text-primary border-2 border-secondary-fixed">
+                    <span class="material-symbols-outlined text-4xl" aria-hidden="true">contact_support</span>
+                </div>
+                <h3 class="font-bold text-xl mb-2">3. Cotiza</h3>
+                <p class="text-on-surface-variant text-sm">Envía tu lista vía WhatsApp o formulario.</p>
+            </div>
+            <div class="text-center relative z-10">
+                <div class="w-20 h-20 bg-surface-container-lowest rounded-2xl flex items-center justify-center mx-auto mb-6 text-primary border-2 border-secondary-fixed">
+                    <span class="material-symbols-outlined text-4xl" aria-hidden="true">verified_user</span>
+                </div>
+                <h3 class="font-bold text-xl mb-2">4. Finaliza</h3>
+                <p class="text-on-surface-variant text-sm">Recibe info comercial y concreta tu pedido.</p>
+            </div>
+        </div>
+
+        <div class="text-center mt-14">
+            <a href="como-comprar.html" class="editorial-gradient text-white px-10 py-4 rounded-lg font-bold text-lg hover:shadow-xl transition-all active:scale-95 inline-block">
+                Ver guía completa
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FAQ (resumen home)
+════════════════════════════════════════ -->
+<section class="py-20 md:py-24 px-6 md:px-20 bg-surface">
+    <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-extrabold text-primary font-headline mb-10 text-center">Preguntas Frecuentes</h2>
+        <div class="space-y-3">
+            <details class="group bg-surface-container-lowest rounded-xl overflow-hidden">
+                <summary class="flex justify-between items-center p-5 md:p-6 cursor-pointer font-bold text-primary group-hover:bg-surface-container-low transition-colors">
+                    ¿Tienen un monto mínimo de compra?
+                    <span class="material-symbols-outlined expand-icon text-on-surface-variant flex-shrink-0" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-5 md:px-6 pb-5 md:pb-6 text-on-surface-variant leading-relaxed text-sm">
+                    Para mantener nuestros precios de importación, el monto mínimo de apertura de cuenta es de $500.000. Para reposiciones subsiguientes, el mínimo se ajusta según el perfil del cliente.
+                </div>
+            </details>
+            <details class="group bg-surface-container-lowest rounded-xl overflow-hidden">
+                <summary class="flex justify-between items-center p-5 md:p-6 cursor-pointer font-bold text-primary group-hover:bg-surface-container-low transition-colors">
+                    ¿Hacen envíos a todo el país?
+                    <span class="material-symbols-outlined expand-icon text-on-surface-variant flex-shrink-0" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-5 md:px-6 pb-5 md:pb-6 text-on-surface-variant leading-relaxed text-sm">
+                    Sí, realizamos despachos a todo Chile a través de transportes convenidos. También ofrecemos retiro presencial en nuestra bodega previa coordinación.
+                </div>
+            </details>
+            <details class="group bg-surface-container-lowest rounded-xl overflow-hidden">
+                <summary class="flex justify-between items-center p-5 md:p-6 cursor-pointer font-bold text-primary group-hover:bg-surface-container-low transition-colors">
+                    ¿Cómo puedo contactarme con un ejecutivo?
+                    <span class="material-symbols-outlined expand-icon text-on-surface-variant flex-shrink-0" aria-hidden="true">expand_more</span>
+                </summary>
+                <div class="px-5 md:px-6 pb-5 md:pb-6 text-on-surface-variant leading-relaxed text-sm">
+                    Puedes escribirnos directamente por WhatsApp, enviar un email a ventas@elcaserito.cl o completar el formulario de contacto. Respondemos en menos de 24 horas hábiles.
+                </div>
+            </details>
+        </div>
+        <div class="text-center mt-8">
+            <a href="como-comprar.html#faq" class="text-primary font-bold hover:underline underline-offset-4">
+                Ver todas las preguntas frecuentes →
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer id="contacto" class="bg-[#F4F4F2]" aria-label="Pie de página">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12 px-6 md:px-12 py-14 md:py-16 max-w-7xl mx-auto">
+        <!-- Columna marca -->
+        <div class="sm:col-span-2 md:col-span-1">
+            <span class="text-xl font-black text-primary mb-4 block font-headline">Importadora El Caserito</span>
+            <p class="text-slate-500 text-sm mb-6 leading-relaxed">Tu socio estratégico en importaciones y ventas al por mayor. Calidad y servicio excepcional.</p>
+            <div class="flex gap-4">
+                <a href="#" class="text-slate-400 hover:text-primary transition-colors font-label text-sm hover:underline decoration-secondary-fixed underline-offset-4">Facebook</a>
+                <a href="#" class="text-slate-400 hover:text-primary transition-colors font-label text-sm hover:underline decoration-secondary-fixed underline-offset-4">Instagram</a>
+            </div>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+            <h4 class="font-bold text-primary mb-5">Contacto</h4>
+            <ul class="space-y-3 text-slate-500 text-sm">
+                <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">phone</span>
+                    <a href="tel:+56983731288" class="hover:text-primary transition-colors">+56 9 1234 5678</a>
+                </li>
+                <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">email</span>
+                    <a href="mailto:ventas@elcaserito.cl" class="hover:text-primary transition-colors">ventas@elcaserito.cl</a>
+                </li>
+                <li class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">location_on</span>
+                    Santiago, Chile
+                </li>
+            </ul>
+        </div>
+
+        <!-- Horarios -->
+        <div>
+            <h4 class="font-bold text-primary mb-5">Horarios</h4>
+            <ul class="space-y-2 text-slate-500 text-sm">
+                <li>Lunes a Viernes: 09:00 – 18:30</li>
+                <li>Sábado: 09:00 – 14:00</li>
+                <li>Domingo: Cerrado</li>
+            </ul>
+        </div>
+
+        <!-- Navegación -->
+        <div>
+            <h4 class="font-bold text-primary mb-5">Explorar</h4>
+            <ul class="space-y-2 text-sm">
+                <li><a href="catalogo.html"     class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Catálogo</a></li>
+                <li><a href="como-comprar.html" class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Cómo Comprar</a></li>
+                <li><a href="contacto.html"     class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Contacto</a></li>
+                <li><a href="como-comprar.html#faq" class="text-slate-500 hover:text-primary transition-colors hover:underline decoration-secondary-fixed underline-offset-4">Preguntas Frecuentes</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="border-t border-slate-200 py-6 px-6 md:px-12 text-center text-slate-400 text-xs">
+        © 2025 Importadora El Caserito. Todos los derechos reservados.
+    </div>
+</footer>
+
+<!-- ═══════════════════════════════════════
+     WHATSAPP FLOTANTE
+════════════════════════════════════════ -->
+<a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos+del+cat%C3%A1logo+para+mi+negocio"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="whatsapp-float bg-[#25D366] text-white px-5 py-3.5 rounded-full shadow-2xl shadow-[#25D366]/30 flex items-center gap-2 font-bold hover:scale-105 transition-transform"
+   aria-label="Consultar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="hidden sm:inline wa-label text-sm">¿Necesitas ayuda?</span>
+</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

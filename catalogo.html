@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es" class="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo mayorista de Importadora El Caserito — Juguetes, papelería, electrónica, bazar, mascotas y más. Precios referenciales para revendedores.">
+    <title>Catálogo — Importadora El Caserito</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#f9f9f7",
+                        "on-primary-container": "#8293b5",
+                        "surface-variant": "#e2e3e1",
+                        "surface-container-low": "#f4f4f2",
+                        "surface-container-highest": "#e2e3e1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#00210c",
+                        "secondary": "#745b00",
+                        "secondary-fixed": "#ffe08d",
+                        "tertiary-container": "#003316",
+                        "secondary-fixed-dim": "#ecc243",
+                        "outline": "#75777e",
+                        "surface-container": "#eeeeec",
+                        "on-surface": "#1a1c1b",
+                        "tertiary-fixed": "#7efba4",
+                        "primary-container": "#1a2b48",
+                        "on-secondary-container": "#735a00",
+                        "on-surface-variant": "#44474d",
+                        "outline-variant": "#c5c6ce",
+                        "background": "#f9f9f7",
+                        "surface-container-high": "#e8e8e6",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary-container": "#1ca85a",
+                        "on-primary": "#ffffff",
+                        "surface": "#f9f9f7",
+                        "secondary-container": "#fed353",
+                        "primary": "#031632",
+                        "tertiary": "#001c09",
+                        "on-background": "#1a1c1b",
+                        "error": "#ba1a1a"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-surface text-on-surface antialiased">
+
+<!-- ═══════════════════════════════════════
+     HEADER
+════════════════════════════════════════ -->
+<header class="fixed top-0 w-full z-50 bg-[#F9F9F7]/80 backdrop-blur-xl shadow-2xl shadow-[#1A1C1B]/5">
+    <nav class="flex justify-between items-center px-6 md:px-8 py-4 max-w-full">
+        <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary font-headline" aria-label="Inicio">
+            Importadora El Caserito
+        </a>
+        <div class="hidden md:flex items-center gap-8" role="navigation" aria-label="Navegación principal">
+            <a href="index.html"        data-page="home"         class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Home</a>
+            <a href="catalogo.html"     data-page="catalogo"     class="text-primary font-bold border-b-2 border-secondary-fixed pb-1 font-label tracking-tight">Catálogo</a>
+            <a href="como-comprar.html" data-page="como-comprar" class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Cómo Comprar</a>
+            <a href="contacto.html"     data-page="contacto"     class="text-slate-600 font-medium hover:text-primary transition-colors duration-200 font-label tracking-tight">Contacto</a>
+        </div>
+        <div class="hidden md:flex items-center gap-4">
+            <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos+del+cat%C3%A1logo+para+mi+negocio"
+               target="_blank" rel="noopener noreferrer"
+               class="editorial-gradient text-white px-6 py-2 rounded-lg font-bold flex items-center gap-2 text-sm active:scale-95 transition-all">
+                <span class="material-symbols-outlined text-base" aria-hidden="true">chat</span>
+                WhatsApp
+            </a>
+        </div>
+        <button id="mobile-menu-btn"
+                class="md:hidden flex items-center justify-center w-10 h-10 text-primary rounded-lg hover:bg-surface-container-low transition-colors"
+                aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+    </nav>
+    <div id="mobile-menu" class="flex-col gap-2 bg-surface/95 backdrop-blur-xl border-t border-outline-variant/20 px-6 py-6 md:hidden" role="navigation">
+        <a href="index.html"        data-page="home"         class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">home</span>Home</a>
+        <a href="catalogo.html"     data-page="catalogo"     class="text-primary font-bold py-3 border-b border-outline-variant/10 flex items-center gap-3"><span class="material-symbols-outlined text-xl" aria-hidden="true">grid_view</span>Catálogo</a>
+        <a href="como-comprar.html" data-page="como-comprar" class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">help_outline</span>Cómo Comprar</a>
+        <a href="contacto.html"     data-page="contacto"     class="text-on-surface font-medium py-3 border-b border-outline-variant/10 flex items-center gap-3 hover:text-primary transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">mail</span>Contacto</a>
+        <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos" target="_blank" rel="noopener noreferrer"
+           class="mt-4 bg-tertiary-fixed text-on-tertiary-container px-6 py-3 rounded-lg font-bold flex items-center gap-2 w-fit">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>WhatsApp
+        </a>
+    </div>
+</header>
+
+<!-- ═══════════════════════════════════════
+     MAIN
+════════════════════════════════════════ -->
+<main class="pt-24 pb-20 px-4 md:px-12 max-w-[1600px] mx-auto min-h-screen">
+
+    <!-- Header de sección -->
+    <header class="mb-10">
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-primary font-headline mb-3">Nuestro Catálogo</h1>
+        <p class="text-on-surface-variant text-lg max-w-2xl">Distribución mayorista de productos de alta rotación. Precios referenciales para bazares, librerías, jugueterías y más.</p>
+    </header>
+
+    <!-- Barra de búsqueda y ordenamiento -->
+    <div class="mb-8 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center justify-between bg-surface-container-low p-4 rounded-xl">
+        <div class="relative flex-1 max-w-xl">
+            <label for="catalog-search" class="sr-only">Buscar productos</label>
+            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" aria-hidden="true">search</span>
+            <input id="catalog-search"
+                   type="search"
+                   placeholder="Buscar por nombre, SKU o categoría..."
+                   class="w-full pl-12 pr-4 py-3 bg-surface-container-lowest border-none rounded-lg focus:ring-2 ring-primary/50 text-on-surface placeholder:text-outline-variant text-sm">
+        </div>
+        <div class="flex items-center gap-3">
+            <label for="sort-select" class="text-sm font-medium text-on-surface-variant whitespace-nowrap">Ordenar por:</label>
+            <select id="sort-select"
+                    class="bg-surface-container-lowest border-none rounded-lg py-3 px-4 text-sm font-medium focus:ring-2 ring-primary/50 w-full sm:w-48">
+                <option>Más recientes</option>
+                <option>Precio: Menor a Mayor</option>
+                <option>Precio: Mayor a Menor</option>
+                <option>Populares</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-8">
+
+        <!-- ── SIDEBAR FILTROS ─────────────────────────── -->
+        <aside class="w-full md:w-64 lg:w-72 shrink-0" aria-label="Filtros del catálogo">
+            <div class="bg-surface rounded-xl p-5 sticky top-28 flex flex-col gap-2">
+                <div class="mb-3">
+                    <h2 class="text-lg font-bold font-headline text-primary">Filtros</h2>
+                    <p class="text-xs text-on-surface-variant">Refinar catálogo</p>
+                </div>
+
+                <nav class="flex flex-col gap-1" aria-label="Filtros de categoría">
+                    <a href="catalogo.html"              class="filter-active rounded-lg px-4 py-3 flex items-center gap-3 text-sm transition-all">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">category</span>Todas las Categorías
+                    </a>
+                    <a href="catalogo.html?cat=juguetes"  class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">smart_toy</span>Juguetes
+                    </a>
+                    <a href="catalogo.html?cat=papeleria" class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">edit_note</span>Papelería
+                    </a>
+                    <a href="catalogo.html?cat=electronica" class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">headphones</span>Electrónica
+                    </a>
+                    <a href="catalogo.html?cat=hogar" class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">home</span>Hogar y Bazar
+                    </a>
+                    <a href="catalogo.html?cat=mascotas" class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">pets</span>Mascotas
+                    </a>
+                    <a href="catalogo.html?cat=bebes" class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">child_friendly</span>Bebés
+                    </a>
+                    <a href="catalogo.html?cat=limpieza" class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">cleaning_services</span>Limpieza
+                    </a>
+                    <a href="catalogo.html?cat=temporada" class="text-slate-600 px-4 py-3 flex items-center gap-3 hover:bg-surface-container-low rounded-lg transition-all text-sm">
+                        <span class="material-symbols-outlined text-xl" aria-hidden="true">local_offer</span>Temporada
+                    </a>
+                </nav>
+
+                <div class="mt-6 border-t border-outline-variant/15 pt-5">
+                    <h3 class="font-bold text-xs uppercase tracking-widest text-outline mb-4">Novedades</h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4">
+                            <span class="text-sm text-on-surface-variant group-hover:text-primary transition-colors">Recién llegados</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4">
+                            <span class="text-sm text-on-surface-variant group-hover:text-primary transition-colors">Liquidación</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4">
+                            <span class="text-sm text-on-surface-variant group-hover:text-primary transition-colors">Más vendidos</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mt-6 border-t border-outline-variant/15 pt-5">
+                    <h3 class="font-bold text-xs uppercase tracking-widest text-outline mb-4">Disponibilidad</h3>
+                    <div class="space-y-3">
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4" checked>
+                            <span class="text-sm text-on-surface-variant group-hover:text-primary transition-colors">En stock</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4">
+                            <span class="text-sm text-on-surface-variant group-hover:text-primary transition-colors">Stock limitado</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- CTA WhatsApp en sidebar -->
+                <div class="mt-6 border-t border-outline-variant/15 pt-5">
+                    <a href="https://wa.me/56983731288?text=Hola%2C+quisiera+hacer+una+consulta+sobre+el+cat%C3%A1logo"
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-tertiary-fixed text-on-tertiary-container font-bold py-3 px-4 rounded-lg flex items-center justify-center gap-2 text-sm hover:opacity-90 transition-opacity">
+                        <span class="material-symbols-outlined text-lg" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                        Consultar disponibilidad
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ── GRID DE PRODUCTOS ───────────────────────── -->
+        <section class="flex-1" aria-label="Productos del catálogo">
+            <p class="text-sm text-on-surface-variant mb-6">Mostrando <strong class="text-on-surface">6</strong> de <strong class="text-on-surface">148</strong> productos</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+
+                <!-- Card 1 -->
+                <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group border border-transparent hover:border-outline-variant/25 transition-all duration-300">
+                    <div class="aspect-square bg-surface-container-low overflow-hidden relative">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9cdEiiQUefZY9a0cj5PUPg5PQiVGC9eNZn48GGXmtME1xK2KD-P2jmk5YrHnh7lPMNjHMUhoTq0c8BfGlRhud0Itt3aAmE_KMCR7zmdQkyxWiSIiza-_sKbWIWOO_mMdnAcBJi07V_CHez-1IZy0tB32A5CUqeyk8fydLJ6k662LLpQNVsE18YxBf5ldULMsAe3ylRKAprtnHBs2AygYsjpqgRZYncHTjUkya8WSrvjuEnwOYuv3WRrY0qN2E0kTFkxYgNJEQWGk"
+                             alt="Slime Galaxy Premium — Pack mayorista">
+                        <div class="absolute top-4 left-4 bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-xs font-bold uppercase tracking-tight">
+                            Top Ventas
+                        </div>
+                    </div>
+                    <div class="p-5 md:p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-[10px] font-bold text-outline uppercase tracking-tighter">SKU: SLM-9923</span>
+                            <span class="text-[10px] font-bold text-on-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded">Infantil</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-1">Slime Galaxy Premium</h3>
+                        <p class="text-sm text-on-surface-variant mb-4">Pack de 12 unidades surtidas</p>
+                        <div class="mb-5">
+                            <span class="text-xs text-outline">Desde</span>
+                            <div class="text-2xl font-black text-primary">$12.450</div>
+                            <span class="text-xs text-on-surface-variant">Bulto cerrado</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <a href="producto.html" class="editorial-gradient text-white py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true">visibility</span>Ver Detalle
+                            </a>
+                            <button onclick="consultarProducto('Slime Galaxy Premium','SLM-9923')"
+                                    class="bg-tertiary-fixed text-on-tertiary-container py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                                Consultar WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group border border-transparent hover:border-outline-variant/25 transition-all duration-300">
+                    <div class="aspect-square bg-surface-container-low overflow-hidden relative">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuA11I_rcII_pnj-ANQjlgKqjbwriO-udZ6SLF94hnwkz-kV_s1Ua3vd3PMtghgq8vDhlgyNm0u4eX_FXGv6p_5d9-nWaFrlIRoumj4bDawINp7yUtth51nqETIMe3bH6xgslm560DCe67oXhrFeK_hNedm9SfjckhQka8CDDWmsl6SoqnQnpVoNToOV-eDw0pTq0rfz1-j9UZ5HxNw_DMPWk77TIsyBxChQY9ivIzC--ErZep2eXgU4rS04x9pqhuOdjobS38bLiJo"
+                             alt="Auriculares Pro-V1 — caja de 5 unidades">
+                    </div>
+                    <div class="p-5 md:p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-[10px] font-bold text-outline uppercase tracking-tighter">SKU: AUD-2044</span>
+                            <span class="text-[10px] font-bold text-on-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded">Electrónica</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-1">Auriculares Pro-V1</h3>
+                        <p class="text-sm text-on-surface-variant mb-4">Caja de 5 unidades</p>
+                        <div class="mb-5">
+                            <span class="text-xs text-outline">Desde</span>
+                            <div class="text-2xl font-black text-primary">$45.900</div>
+                            <span class="text-xs text-on-surface-variant">Precio por bulto</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <a href="producto.html" class="editorial-gradient text-white py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true">visibility</span>Ver Detalle
+                            </a>
+                            <button onclick="consultarProducto('Auriculares Pro-V1','AUD-2044')"
+                                    class="bg-tertiary-fixed text-on-tertiary-container py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                                Consultar WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group border border-transparent hover:border-outline-variant/25 transition-all duration-300">
+                    <div class="aspect-square bg-surface-container-low overflow-hidden relative">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKErCBKAesgGRqxrNObK7qmbe3u62joh5vo1IExu4cVhnD-rNnx8CZijASoo3aLxHIsDoRghNsrlNeyRBKPt2cY0tx1r8V_jct7xL5_SLA-kGvrCSQsvglzkHotCFxjxg-2ROP6uzJ6T7CJEVBUTkCfvdCZJ0SKZE8hXgBfAeRIJsBF7xYgBQ4gwPAsERRyzcPSxpOvaW_5eFLjP84AaSILH0N8NTOsJFouSRG1aUDr88s64cBVb4Xov4wJkWSQ5CoqdXqje-HyU"
+                             alt="Cuadernos Eco-Lino — pack mayorista">
+                        <div class="absolute top-4 right-4 bg-[#1CA85A] text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-tight">
+                            Nuevo
+                        </div>
+                    </div>
+                    <div class="p-5 md:p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-[10px] font-bold text-outline uppercase tracking-tighter">SKU: LIB-8831</span>
+                            <span class="text-[10px] font-bold text-on-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded">Librería</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-1">Cuadernos Eco-Lino</h3>
+                        <p class="text-sm text-on-surface-variant mb-4">Pack mayorista 24u.</p>
+                        <div class="mb-5">
+                            <span class="text-xs text-outline">Desde</span>
+                            <div class="text-2xl font-black text-primary">$8.200</div>
+                            <span class="text-xs text-on-surface-variant">IVA no incluido</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <a href="producto.html" class="editorial-gradient text-white py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true">visibility</span>Ver Detalle
+                            </a>
+                            <button onclick="consultarProducto('Cuadernos Eco-Lino','LIB-8831')"
+                                    class="bg-tertiary-fixed text-on-tertiary-container py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                                Consultar WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group border border-transparent hover:border-outline-variant/25 transition-all duration-300">
+                    <div class="aspect-square bg-surface-container-low overflow-hidden relative">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzz9FIrnuGXfcX8SNIcgXKjWBHoEn0aYrNo_-Cf74RsyQdu0BXGZVd1We5wClAJN4BUE2Uk8yS6VWPGolKK8mxI0orK0xnc-r6SYF436ksY08RXz4tU_jkpbl6VZRS04OSfoUy92h7t1B05p4Y-9iRHBPuic9Fqb_2h0q-ON5F-JwgmOPjj6Hrvh9GJbJDx2mkwqmfA4muJOH5unP_pJqAfAg8l1tFoCAkOqPaGLmIbEWFh-kDzhGrarZjRoxGuMErPiD5ItM_4z8"
+                             alt="Mamaderas Soft-Touch — pack 6 unidades">
+                    </div>
+                    <div class="p-5 md:p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-[10px] font-bold text-outline uppercase tracking-tighter">SKU: BB-4421</span>
+                            <span class="text-[10px] font-bold text-on-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded">Bebés</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-1">Mamaderas Soft-Touch</h3>
+                        <p class="text-sm text-on-surface-variant mb-4">Pack de 6 unidades</p>
+                        <div class="mb-5">
+                            <span class="text-xs text-outline">Desde</span>
+                            <div class="text-2xl font-black text-primary">$18.900</div>
+                            <span class="text-xs text-on-surface-variant text-[#ba1a1a] font-medium">Stock Limitado</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <a href="producto.html" class="editorial-gradient text-white py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true">visibility</span>Ver Detalle
+                            </a>
+                            <button onclick="consultarProducto('Mamaderas Soft-Touch','BB-4421')"
+                                    class="bg-tertiary-fixed text-on-tertiary-container py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                                Consultar WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5 -->
+                <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group border border-transparent hover:border-outline-variant/25 transition-all duration-300">
+                    <div class="aspect-square bg-surface-container-low overflow-hidden relative">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFyR2K2gMB36AOEMpev7rcg0c0cHU0QaDQMekjPOijnF_NZGEPlNMqX5cPAzyivwVUlZImODhuTUpdW_lqjD3jfLGRl5T629Da0jFWlCv7Lw8jT5C-Mjssh3eywxnMJiRHUMPEv3g5o5qNeP3fsk3H9lEjYepGs2Xqq_KmLa-sq7A1OM1iGoty-lagXeRstmmNBv6LSUqZ3KZ7amCTgKo4b0hpekvWbePcEd0322IXz7ybzTexPxnUdtLz0r7t6DhSIc2KEuQtBBM"
+                             alt="Set Limpieza Master — caja master 10 sets">
+                    </div>
+                    <div class="p-5 md:p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-[10px] font-bold text-outline uppercase tracking-tighter">SKU: CL-1022</span>
+                            <span class="text-[10px] font-bold text-on-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded">Limpieza</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-1">Set Limpieza Master</h3>
+                        <p class="text-sm text-on-surface-variant mb-4">Caja Master 10 sets</p>
+                        <div class="mb-5">
+                            <span class="text-xs text-outline">Desde</span>
+                            <div class="text-2xl font-black text-primary">$32.100</div>
+                            <span class="text-xs text-on-surface-variant">Precio mayorista</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <a href="producto.html" class="editorial-gradient text-white py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true">visibility</span>Ver Detalle
+                            </a>
+                            <button onclick="consultarProducto('Set Limpieza Master','CL-1022')"
+                                    class="bg-tertiary-fixed text-on-tertiary-container py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                                Consultar WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6 -->
+                <article class="bg-surface-container-lowest rounded-xl overflow-hidden product-card group border border-transparent hover:border-outline-variant/25 transition-all duration-300">
+                    <div class="aspect-square bg-surface-container-low overflow-hidden relative">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN_n9-egO0gcQS0zIM3TskC-YhdzMweS9EiWvMuTFsrflFbE5fhEoiNEbIEnU1CGV1w7d5SHGdjBggTDBClCvFHP7Thnbr3MFLexQ46zgO5L92pXBehJpjDvNwen-6F02SiXYNemxaFShRUV_po9fVje_0MBVJkkYD28SB2ZsPyD0Ea3GKp22PcOf0znpZkhsjWL_tQuSilC3QqSqmgRiSJRkhgzR3DhOFPW6DZ_yIiY0miu8eqY4lOkz6LN2o3G8gtIQ"
+                             alt="Lapiceras Gel-Max — display 48 unidades">
+                    </div>
+                    <div class="p-5 md:p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <span class="text-[10px] font-bold text-outline uppercase tracking-tighter">SKU: ESC-5541</span>
+                            <span class="text-[10px] font-bold text-on-tertiary-container bg-tertiary-fixed px-2 py-0.5 rounded">Librería</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-primary mb-1">Lapiceras Gel-Max</h3>
+                        <p class="text-sm text-on-surface-variant mb-4">Display de 48 unidades</p>
+                        <div class="mb-5">
+                            <span class="text-xs text-outline">Desde</span>
+                            <div class="text-2xl font-black text-primary">$15.600</div>
+                            <span class="text-xs text-on-surface-variant">Excelente rotación</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <a href="producto.html" class="editorial-gradient text-white py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true">visibility</span>Ver Detalle
+                            </a>
+                            <button onclick="consultarProducto('Lapiceras Gel-Max','ESC-5541')"
+                                    class="bg-tertiary-fixed text-on-tertiary-container py-2.5 rounded-lg font-bold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+                                <span class="material-symbols-outlined text-base" aria-hidden="true" style="font-variation-settings:'FILL' 1">chat</span>
+                                Consultar WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div><!-- /grid -->
+
+            <!-- Paginación -->
+            <nav class="mt-14 flex justify-center items-center gap-2" aria-label="Paginación">
+                <button class="pagination-btn" aria-label="Página anterior">
+                    <span class="material-symbols-outlined text-lg" aria-hidden="true">chevron_left</span>
+                </button>
+                <button class="pagination-btn active" aria-current="page" aria-label="Página 1">1</button>
+                <button class="pagination-btn" aria-label="Página 2">2</button>
+                <button class="pagination-btn" aria-label="Página 3">3</button>
+                <span class="text-outline mx-1 text-sm" aria-hidden="true">...</span>
+                <button class="pagination-btn" aria-label="Página 12">12</button>
+                <button class="pagination-btn" aria-label="Página siguiente">
+                    <span class="material-symbols-outlined text-lg" aria-hidden="true">chevron_right</span>
+                </button>
+            </nav>
+
+        </section><!-- /product grid -->
+    </div><!-- /flex container -->
+</main>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer class="bg-[#F4F4F2]" aria-label="Pie de página">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12 px-6 md:px-12 py-14 md:py-16 max-w-7xl mx-auto">
+        <div class="sm:col-span-2 md:col-span-1">
+            <span class="text-xl font-black text-primary mb-4 block font-headline">Importadora El Caserito</span>
+            <p class="text-slate-500 text-sm mb-6 leading-relaxed">Líderes en importación directa y distribución mayorista. Calidad y precio garantizado para tu comercio.</p>
+        </div>
+        <div>
+            <h4 class="font-bold text-primary mb-5">Contacto</h4>
+            <ul class="space-y-3 text-slate-500 text-sm">
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">phone</span><a href="tel:+56983731288" class="hover:text-primary transition-colors">+56 9 1234 5678</a></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">email</span><a href="mailto:ventas@elcaserito.cl" class="hover:text-primary transition-colors">ventas@elcaserito.cl</a></li>
+                <li class="flex items-center gap-2"><span class="material-symbols-outlined text-base text-on-surface-variant" aria-hidden="true">location_on</span>Santiago, Chile</li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-bold text-primary mb-5">Horarios</h4>
+            <ul class="space-y-2 text-slate-500 text-sm">
+                <li>Lunes a Viernes: 09:00 – 18:30</li>
+                <li>Sábado: 09:00 – 14:00</li>
+                <li>Domingo: Cerrado</li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-bold text-primary mb-5">Newsletter</h4>
+            <p class="text-xs text-slate-500 mb-4">Recibe nuestras novedades y ofertas semanales.</p>
+            <form class="flex gap-2" onsubmit="return false">
+                <label for="newsletter-email" class="sr-only">Email para newsletter</label>
+                <input id="newsletter-email" type="email" placeholder="Tu email" class="bg-white border-none rounded-lg px-4 py-2 text-sm flex-1 focus:ring-2 ring-primary">
+                <button type="submit" class="bg-primary text-white p-2 rounded-lg hover:bg-primary-container transition-colors" aria-label="Suscribirse">
+                    <span class="material-symbols-outlined text-base" aria-hidden="true">send</span>
+                </button>
+            </form>
+        </div>
+    </div>
+    <div class="border-t border-outline-variant/10 py-6 px-6 md:px-12 text-center text-xs text-slate-400">
+        © 2025 Importadora El Caserito. Todos los derechos reservados.
+    </div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/56983731288?text=Hola%2C+quisiera+cotizar+productos+del+cat%C3%A1logo+para+mi+negocio"
+   target="_blank" rel="noopener noreferrer"
+   class="whatsapp-float bg-[#25D366] text-white px-5 py-3.5 rounded-full shadow-2xl shadow-[#25D366]/30 flex items-center gap-2 font-bold hover:scale-105 transition-transform"
+   aria-label="Consultar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="hidden sm:inline wa-label text-sm">¿Necesitas ayuda?</span>
+</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
